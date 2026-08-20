@@ -143,6 +143,7 @@ outputs/                             generated submission files (gitignored)
 
 ## Notes
 
-Built during an introductory AI/ML course in summer 2026, on the hAIplay platform. This was my first machine learning project. The dataset came from the course.
+Built during an introductory AI/ML course in summer 2026, on the hAIplay platform (hAIppy). 
+This was my first machine learning project. The dataset came from the course.
 
 Licensed under the [MIT License](LICENSE).
