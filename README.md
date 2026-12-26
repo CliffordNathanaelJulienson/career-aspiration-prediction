@@ -2,7 +2,11 @@
 
 Given a student's grades and study habits, suggest 3 careers out of 17.
 
-**Corrected in December 2026.** My first version of this project reported a Hit Rate@3 of 0.858. That number came from a data leak. With the leak fixed, the best model scores about 0.68.
+Corrected in December 2026:
+
+- My first version reported a Hit Rate@3 of 0.858.
+- That number came from a data leak.
+- With the leak fixed, the best model scores about 0.68.
 
 ## The leak
 
